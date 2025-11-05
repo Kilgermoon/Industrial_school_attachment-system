@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Password</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        
+        .reset-wrap {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .reset-wrap h2 {
+            margin-bottom: 1rem;
+            color: #fff;
+            font-weight: 600;
+        }
+        
+        .reset-wrap form {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .reset-wrap .group {
+            margin-bottom: 1.2rem;
+            text-align: left;
+        }
+        
+        .reset-wrap .label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 14px;
+            color: #f1f1f1;
+        }
+        
+        .reset-wrap .input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-radius: 6px;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+        
+        .reset-wrap .input:focus {
+            border-color: #fff;
+            background: rgba(255, 255, 255, 0.3);
+        }
+        
+        .reset-wrap .button {
+            padding: 0.75rem;
+            border: none;
+            background: #28a745;
+            color: white;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s;
+        }
+        
+        .reset-wrap .button:hover {
+            background: #218838;
+            transform: scale(1.05);
+        }
+        
+        .reset-wrap .button:active {
+            transform: scale(0.98);
+        }
+        
+        .reset-wrap a {
+            color: #f1f1f1;
+            text-decoration: none;
+            font-size: 14px;
+            display: block;
+            margin-top: 1rem;
+        }
+        
+        .reset-wrap a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="reset-wrap">
+        <h2>Reset Password</h2>
+        <form method="post" action="reset_password.php">
+            <div class="group">
+                <label for="email" class="label">Email Address</label>
+                <input id="email" type="email" class="input" name="email" required>
+            </div>
+            <div class="group">
+                <input type="submit" class="button" value="Send Reset Link" name="btn_reset_request">
+            </div>
+        </form>
+        <a href="index.php">Back to Home</a>
+    </div>
+</body>
+
+</html>
